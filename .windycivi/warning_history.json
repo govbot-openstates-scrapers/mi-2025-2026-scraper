@@ -248,5 +248,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-17": {
+    "warning_count": 160,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "11:10:23 WARNING openstates: Missing journal link for SB 0001 passed; given immediate effect Roll Call #454 Yeas 56 Nays 0 Excused 0 Not Voting 54, Trying to generate it using journal reference HJ 90 Pg. 0",
+      "11:10:23 WARNING openstates: Could not fetch roll call document at https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2026-HJ-12-17-090.htm, unable to extract vote",
+      "11:10:29 WARNING openstates: Missing journal link for SB 0002 passed; given immediate effect Roll Call #455 Yeas 57 Nays 0 Excused 0 Not Voting 53, Trying to generate it using journal reference HJ 90 Pg. 0"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
