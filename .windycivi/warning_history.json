@@ -416,5 +416,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-31": {
+    "warning_count": 55,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "12:41:17 WARNING openstates: Missing journal link for SB 0082 ROLL CALL: ROLL CALL # 305 YEAS 24 NAYS 8 EXCUSED 5 NOT VOTING 1, Trying to generate it using journal reference SJ 88 Pg. 0",
+      "12:43:39 WARNING openstates: Missing journal link for SB 0144 ROLL CALL: ROLL CALL # 306 YEAS 32 NAYS 0 EXCUSED 6 NOT VOTING 0, Trying to generate it using journal reference SJ 88 Pg. 0",
+      "12:45:30 WARNING openstates: Missing journal link for HR 0195 roll call Roll Call #290 Yeas 56 Nays 42 Excused 0 Not Voting 12, Trying to generate it using journal reference HJ 106 Pg. 0"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
